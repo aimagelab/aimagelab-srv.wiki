@@ -90,7 +90,13 @@ pip3 install --user torchvision
 ```
 
 ### Using the SLURM scheduler
+New Galileo and Marconi use a SLURM scheduler, just like aimagelab-srv. If you are not familiar with SLURM, see [this wiki page](../SLURM) for a short introduction.
+
+When working on the New Galileo, you should always use the partition `gll_usr_gpuprod`, which contains GPU-equipped nodes.
+
+For example, to have an interactive shell with one GPU, just run:
 ```
 srun --partition gll_usr_gpuprod --gres=gpu:1 --pty bash
 ```
-### Launching batch jobs
+
+You can also, of course, create batch jobs.
