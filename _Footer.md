@@ -1,0 +1,1 @@
+For ordinary requests/support, open an issue in this repository. For hardware/software emergencies, call +393488634023.
