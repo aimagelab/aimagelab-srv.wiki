@@ -37,7 +37,7 @@ The command: `saldo -b` shows all defined accounts for the username together wit
 
 The elapsed time spent by the users' batch jobs, multiplied by the number of reserved cores (core-h),  is used to decrease the account budget; the update occurs once a day, at midnight, taking into account all jobs completed in the past 24 hours.
 
-_If you are a student, you should ask to your manager a quota (in terms of core-h) and monitor the cost of jobs accordingly. Since the amount of available resources is limited, we take this quite seriously._ There is a [wiki page](../Cineca-HPC-Users) which enumerates all the users along with their quotas.
+_If you are a student, you should ask to your manager a quota (in terms of core-h) and monitor the cost of jobs accordingly. Since the amount of available resources is limited, we take this quite seriously._ There is a [wiki page](Cineca-HPC-Users) which enumerates all the users along with their quotas.
 
 ### Storage areas
 There are two different storage areas that you might use.
@@ -90,7 +90,7 @@ pip3 install --user torchvision
 ```
 
 ### Using the SLURM scheduler
-New Galileo and Marconi use a SLURM scheduler, just like aimagelab-srv. If you are not familiar with SLURM, see [this wiki page](../SLURM) for a short introduction.
+New Galileo and Marconi use a SLURM scheduler, just like aimagelab-srv. If you are not familiar with SLURM, see [this wiki page](SLURM) for a short introduction.
 
 When working on the New Galileo, you should always use the partition `gll_usr_gpuprod`, which contains GPU-equipped nodes.
 
