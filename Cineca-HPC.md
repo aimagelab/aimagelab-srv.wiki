@@ -12,7 +12,7 @@ Project number | Name/Account | Grant type | HPC Platform | Budget (hrs) | Start
 IsC38 | DeepVid | Iscra C | Galileo | 6 000 |9 February, 2016 | 9 November, 2016 | ✘
 IsC47 | DeepVD  | Iscra C | Galileo | 13 000 | 7 December, 2016 | 7 September, 2017 | ✘
 IsC55 | DeepCA  | Iscra C | New Galileo | 50 000 | 12 October, 2017 | 12 July, 2018 | ✔
---    | DeepVS  | Iscra C | New Galileo / DAVIDE | 26 000 (expected) | -- | -- | ⌛
+IsCXX    | DeepVS  | Iscra C | New Galileo | 10 000 | -- | -- | ✔
 
 **Legend**:
 ✘ Expired
