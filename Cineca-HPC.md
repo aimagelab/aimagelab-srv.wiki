@@ -7,12 +7,12 @@ Cineca HPC, at present, is mainly used:
 ### Requested projects
 Access to Cineca HPC facilities is subject to the activation of appropriate ISCRA projects. Staff from AImagelab usually requires a new project shortly before the current active project (marked with ✔) expires.
 
-Project number | Name/Account | Grant type | HPC Platform | Budget (hrs) | Starts | Expires | Status
--------------- | ------------ | -----------|--------------|--------|---------|--------|-------
-IsC38 | DeepVid | Iscra C | Galileo | 6 000 |9 February, 2016 | 9 November, 2016 | ✘
-IsC47 | DeepVD  | Iscra C | Galileo | 13 000 | 7 December, 2016 | 7 September, 2017 | ✘
-IsC55 | DeepCA  | Iscra C | New Galileo | 50 000 | 12 October, 2017 | 12 July, 2018 | ✔
-IsCXX    | DeepVS  | Iscra C | New Galileo | 10 000 | -- | -- | ✔
+Project number | PI | Name/Account | Grant type | HPC Platform | Budget (hrs) | Starts | Expires | Status
+-------------- | ---|--------- | -----------|--------------|--------|---------|--------|-------
+IsC38 | Cucchiara | DeepVid | Iscra C | Galileo | 6 000 |9 February, 2016 | 9 November, 2016 | ✘
+IsC47 | Cucchiara | DeepVD  | Iscra C | Galileo | 13 000 | 7 December, 2016 | 7 September, 2017 | ✘
+IsC55 | Cucchiara | DeepCA  | Iscra C | New Galileo | 50 000 | 12 October, 2017 | 12 July, 2018 | ✘
+IsC62 | Baraldi | DeepVS  | Iscra C | New Galileo/DAVIDE | 10 000 | 8 June, 2018 | 8 March, 2019 | ✔
 
 **Legend**:
 ✘ Expired
