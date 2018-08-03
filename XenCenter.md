@@ -1,8 +1,8 @@
 ## Increase Storage Size of VM with Ubuntu 18
 
-1. Shutdown VM
-1. Increase Disk Space in XenCenter
-1. Start VM
+1. shutdown VM
+1. increase Disk Space in XenCenter
+1. start VM
 1. run `parted` and prompt `print free` and then `Fix`
 1. run `sudo fdisk /dev/xvda` and prompt the following commands (with respect to the partion to enlarge) 
 ```# fdisk /dev/xvda
@@ -65,7 +65,7 @@ The kernel still uses the old table. The new table will be used at
 the next reboot or after you run partprobe(8) or kpartx(8)
 Syncing disks.
 ```
-1. Reboot VM
+1. reboot VM
 1. run `sudo resize2fs`
 1. check the storage with `df -h`
 
