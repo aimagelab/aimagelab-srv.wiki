@@ -4,7 +4,7 @@
 1. Increase Disk Space in XenCenter
 1. Start VM
 1. run `parted` and prompt `print free` and then `Fix`
-1. run `fdisk /dev/xvda` and prompt the following commands (with respect to the partion to enlarge) 
+1. run `sudo fdisk /dev/xvda` and prompt the following commands (with respect to the partion to enlarge) 
 ```# fdisk /dev/xvda
 
 WARNING: DOS-compatible mode is deprecated. It's strongly recommended to
