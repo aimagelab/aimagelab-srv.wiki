@@ -1,4 +1,4 @@
-## Increase Storage Size with Ubuntu 18
+## Increase Storage Size of VM with Ubuntu 18
 
 1. Shutdown VM
 1. Increase Disk Space in XenCenter
