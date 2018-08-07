@@ -8,9 +8,9 @@ Wheels are built and placed, every monday morning, inside:
 At present, we build for Python 2, 3.5 e 3.6 and CUDA 8.0.
 
 ```
-torch-0.4.0-cp27-cp27mu-linux_x86_64.whl   # Python 2
-torch-0.4.0-cp35-cp35m-linux_x86_64.whl    # Python 3.5
-torch-0.4.0-cp36-cp36m-linux_x86_64.whl    # Python 3.6
+torch-1.0.0-cp27-cp27mu-linux_x86_64.whl   # Python 2
+torch-1.0.0-cp35-cp35m-linux_x86_64.whl    # Python 3.5
+torch-1.0.0-cp36-cp36m-linux_x86_64.whl    # Python 3.6
 ```
 
 To install a wheel, just select the one appropriate for your Python version and run:
@@ -23,10 +23,10 @@ pip install --user  /homes/lbaraldi/pytorch_builder/whl/whl_name.whl
 ## How does it work
 The code of the builder lives inside `/homes/lbaraldi/pytorch_builder/build_all.sh`.
 
-A crontab owned by `lbaraldi` on `aimagelab-srv-login` creates and submits a SLURM job which calls the script:
+A crontab owned by `administrator` on `aimagelab-srv-login` creates and submits a SLURM job which calls the script:
 
 ```
-lbaraldi@aimagelab-srv-login:~$ crontab -l
+administrator@aimagelab-srv-login:~$ crontab -l
 0 0 * * MON cd /homes/lbaraldi/pytorch_builder; srun -J pytorch_builder -o log.txt build_all.sh
 ```
 
