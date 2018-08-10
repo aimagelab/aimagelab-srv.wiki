@@ -25,13 +25,15 @@ Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti 
 ## Settare il `CUDA_VISIBLE_DEVICES`
 Per evitare di utilizzare GPU assegnate ad altri, consigliamo di settare la variabile d'ambiente `CUDA_VISIBLE_DEVICES`. È importante, però, settarla solo sui nodi di sviluppo (per ora, `aimagelab-srv-00`) per non interferire con SLURM sui nodi di calcolo.
 
-La modalità consigliata è quella di inserire nel proprio `.bash_profile` le seguenti linee:
+La modalità consigliata (grazie a @berserkrambo) è quella di inserire nel proprio `.bash_profile` le seguenti linee:
 ```
 if [ $HOSTNAME = 'aimagelab-srv-00' ]; then
         export CUDA_VISIBLE_DEVICES=<GPU_ID>
 fi
 ```
+
 dove `<GPU_ID>` è l'ID della GPU associata all'utente, come da tabella. Il file `.bash_profile` di default non esiste su aimagelab-srv, quindi potreste doverlo creare.
+
 
 ## Configurazione di PyCharm
 
