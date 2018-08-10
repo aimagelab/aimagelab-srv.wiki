@@ -32,7 +32,7 @@ if [ $HOSTNAME = 'aimagelab-srv-00' ]; then
 fi
 ```
 
-dove `<GPU_ID>` è l'ID della GPU associata all'utente, come da tabella. Il file `.bash_profile` di default non esiste su aimagelab-srv, quindi potreste doverlo creare.
+dove `<GPU_ID>` è l'ID della GPU associata all'utente, come da tabella. Il file `.profile` di default non esiste su aimagelab-srv, quindi potreste doverlo creare.
 
 
 ## Configurazione di PyCharm
