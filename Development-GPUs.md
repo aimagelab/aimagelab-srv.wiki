@@ -22,6 +22,17 @@ Per richiedere l'assegnazione di una GPU di sviluppo, aprire una nuova issue in 
 ## Configurazione dei nodi
 Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv, pur non essendo nodi SLURM. Conseguentemente, vedono il file system `/homes` e `/nas` e utilizzano i module environments (comando `module`) per lo switch tra diverse versioni di CUDA e Anaconda.
 
+## Settare il `CUDA_VISIBLE_DEVICES`
+Per evitare di utilizzare GPU assegnate ad altri, consigliamo di settare la variabile d'ambiente `CUDA_VISIBLE_DEVICES`. È importante, però, settarla solo sui nodi di sviluppo (per ora, `aimagelab-srv-00`) per non interferire con SLURM sui nodi di calcolo.
+
+La modalità consigliata è quella di inserire nel proprio `.bash_profile` le seguenti linee:
+```
+if [ $HOSTNAME = 'aimagelab-srv-00' ]; then
+        export CUDA_VISIBLE_DEVICES=<GPU_ID>
+fi
+```
+dove `<GPU_ID>` è l'ID della GPU associata all'utente, come da tabella. Il file `.bash_profile` di default non esiste su aimagelab-srv, quindi potreste doverlo creare.
+
 ## Configurazione di PyCharm
 
 ### Creazione di un nuovo progetto
@@ -74,11 +85,3 @@ Cliccate OK e uscite dai Settings. PyCharm impiegherà qualche minuto per sincro
 A questo punto, potete creare un file Python e debuggarlo. Dovreste vedere correttamente le informazioni di debug:
 
 ![](https://github.com/aimagelab/aimagelab-srv/blob/master/assets/development-gpus/7.PNG)
-
-**Importante**: settate il `CUDA_VISIBLE_DEVICES` relativo alla vostra GPU. Per farlo, andate in Run->Edit configurations, e aggiungete `CUDA_VISIBLE_DEVICES` alle environment variables della vostra configurazione di debug:
-
-![](https://github.com/aimagelab/aimagelab-srv/blob/master/assets/development-gpus/8.PNG)
-
-Ricordate di fare lo stesso quando create nuove configurazioni di debug.
-
-È importante non settare il `CUDA_VISIBLE_DEVICES` nel proprio `.bashrc`, poiché interferirebbe con il meccanismo di assegnamento delle GPU di SLURM.
