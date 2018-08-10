@@ -25,7 +25,7 @@ Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti 
 ## Settare il `CUDA_VISIBLE_DEVICES`
 Per evitare di utilizzare GPU assegnate ad altri, consigliamo di settare la variabile d'ambiente `CUDA_VISIBLE_DEVICES`. È importante, però, settarla solo sui nodi di sviluppo (per ora, `aimagelab-srv-00`) per non interferire con SLURM sui nodi di calcolo.
 
-La modalità consigliata (grazie a @berserkrambo) è quella di inserire nel proprio `.bash_profile` le seguenti linee:
+La modalità consigliata (grazie a @berserkrambo) è quella di inserire nel proprio `.profile` le seguenti linee:
 ```
 if [ $HOSTNAME = 'aimagelab-srv-00' ]; then
         export CUDA_VISIBLE_DEVICES=<GPU_ID>
