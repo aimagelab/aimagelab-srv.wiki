@@ -18,6 +18,7 @@ Per richiedere l'assegnazione di una GPU di sviluppo, aprire una nuova issue in 
 | Angelo Porrello    | aporrello  | assegnisti | aimagelab-srv-00 | 10                   |
 | Matteo Tomei       | mtomei     | tesisti    | aimagelab-srv-00 | 11                   |
 | Federico Fulgeri   | ffulgeri   | tesisti    | aimagelab-srv-00 | 12                   |
+| Fabio Manganaro    | fmanganaro | ospiti     | aimagelab-srv-00 | 13 |
 
 ## Configurazione dei nodi
 Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv, pur non essendo nodi SLURM. Conseguentemente, vedono il file system `/homes` e `/nas` e utilizzano i module environments (comando `module`) per lo switch tra diverse versioni di CUDA e Anaconda.
