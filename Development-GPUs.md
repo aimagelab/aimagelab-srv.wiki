@@ -13,10 +13,10 @@ Per richiedere l'assegnazione di una GPU di sviluppo, aprire una nuova issue in 
 | Fabio Lanzi        | flanzi     | assegnisti | aimagelab-srv-00 | 5                    |
 | Federico Bolelli   | fbolelli   | dottorandi | aimagelab-srv-00 | 6                    |
 | Michele Cancilla   | mcancilla  | assegnisti | aimagelab-srv-00 | 7                    |
-| Federico Pollastri | fpollastri | collaborazioni | aimagelab-srv-00 | 8                    |
-| Stefano Pini       | spini      | collaborazioni | aimagelab-srv-00 | 9                    |
-| Angelo Porrello    | aporrello  | assegnisti | aimagelab-srv-00 | 10                   |
-| Matteo Tomei       | mtomei     | tesisti    | aimagelab-srv-00 | 11                   |
+| Federico Pollastri | fpollastri | dottorandi | aimagelab-srv-00 | 8                    |
+| Stefano Pini       | spini      | dottorandi | aimagelab-srv-00 | 9                    |
+| Angelo Porrello    | aporrello  | dottorandi | aimagelab-srv-00 | 10                   |
+| Matteo Tomei       | mtomei     | dottorandi | aimagelab-srv-00 | 11                   |
 | Federico Fulgeri   | ffulgeri   | tesisti    | aimagelab-srv-00 | 12                   |
 | Fabio Manganaro    | fmanganaro | tesisti     | aimagelab-srv-00 | 13 |
 | Rosario Di Carlo    | rdicarlo | tesisti | aimagelab-srv-00 | 14 |
