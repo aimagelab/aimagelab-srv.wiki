@@ -46,11 +46,9 @@ Passate poi alla scheda "**Project interpreter**" e aggiungete un nuovo project 
 
 Nella schermata successiva, inserite poi la password.
 
-Selezionate l'interprete: utilizzate `/usr/local/anaconda2/bin/python` per Anaconda2, o `/usr/local/anaconda3/bin/python` per Anaconda3 (questi sono gli equivalenti di `module load anaconda2` e `module load anaconda3`). In alternativa, inserite il path di un vostro virtualenv.
+Selezionate l'interprete: utilizzate `/usr/local/anaconda2/request_dev_gpu.sh` per Anaconda2, o `/usr/local/anaconda3/request_dev_gpu.sh` per Anaconda3. Se utilizzate un virtualenv, copiate uno dei due .sh nella vostra home folder e aggiustate il path del binario di Python di conseguenza.
 
 Aggiornate anche le sync folders come sopra.
-
-![](https://github.com/aimagelab/aimagelab-srv/blob/master/assets/development-gpus/6.PNG)
 
 Cliccate OK e uscite dai Settings. PyCharm impiegherà qualche minuto per sincronizzarsi con il server.
 
