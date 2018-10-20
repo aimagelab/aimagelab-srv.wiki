@@ -4,7 +4,7 @@ AImageLab mette a disposizione GPU di sviluppo utilizzabili tramite debugging re
 Possono accedere alle GPU di sviluppo tutti gli utenti dell'LDAP AImageLab-SRV (strutturati, dottorandi, assegnisti, tesisti). Per richiedere la registrazione di un nuovo utente, aprire una issue in questo repository.
 
 ## Configurazione dei nodi
-Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv, pur non essendo nodi SLURM. Conseguentemente, vedono il file system `/homes` e `/nas` e utilizzano i module environments (comando `module`) per lo switch tra diverse versioni di CUDA e Anaconda.
+Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv. Conseguentemente, vedono il file system `/homes` e `/nas` e possono utilizzare i module environments.
 
 ## Configurazione di PyCharm
 
