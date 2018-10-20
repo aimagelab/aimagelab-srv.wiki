@@ -1,7 +1,7 @@
 AImageLab mette a disposizione GPU di sviluppo utilizzabili tramite debugging remoto. Le GPU di sviluppo sono gestite da SLURM, all'interno della partizione `dev`.
 
-## Assegnamento di una GPU di sviluppo
-Per richiedere l'assegnazione di una GPU di sviluppo, aprire una nuova issue in questo repository. Possono fare richiesta personale strutturato, assegnisti, dottorandi e tesisti che non abbiano una GPU di sviluppo sul proprio PC.
+## Accesso alle GPU di sviluppo
+Possono accedere alle GPU di sviluppo tutti gli utenti dell'LDAP AImageLab-SRV (strutturati, dottorandi, assegnisti, tesisti). Per richiedere la registrazione di un nuovo utente, aprire una issue in questo repository.
 
 ## Configurazione dei nodi
 Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv, pur non essendo nodi SLURM. Conseguentemente, vedono il file system `/homes` e `/nas` e utilizzano i module environments (comando `module`) per lo switch tra diverse versioni di CUDA e Anaconda.
