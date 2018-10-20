@@ -1,11 +1,10 @@
 AImageLab mette a disposizione GPU di sviluppo utilizzabili tramite debugging remoto.
 
 ## Assegnamento di una GPU di sviluppo
-Per richiedere l'assegnazione di una GPU di sviluppo, aprire una nuova issue in questo repository. Possono fare richiesta personale strutturato, assegnisti, dottorandi e tesisti che non abbiano una GPU di sviluppo sul proprio PC.
+Non è più possibile richiedere GPU in modalità esclusiva, se non per esigenze documentate. Le assegnazioni attualmente attive, riportate sotto, sono **ad esaurimento**.
 
 | Nome e cognome     | username   | group      | host             | CUDA_VISIBLE_DEVICES |
 |--------------------|------------|------------|------------------|----------------------|
-| Lorenzo Baraldi    | lbaraldi   | assegnisti | aimagelab-srv-00 | 0                    |
 | Marcella Cornia    | mcornia    | dottorandi | aimagelab-srv-00 | 1                    |
 | Davide Abati       | dabati     | dottorandi | aimagelab-srv-00 | 2                    |
 | Andrea Palazzi     | apalazzi   | dottorandi | aimagelab-srv-00 | 3                    |
@@ -20,8 +19,6 @@ Per richiedere l'assegnazione di una GPU di sviluppo, aprire una nuova issue in 
 | Federico Fulgeri   | ffulgeri   | tesisti    | aimagelab-srv-00 | 12                   |
 | Fabio Manganaro    | fmanganaro | tesisti     | aimagelab-srv-00 | 13 |
 | Rosario Di Carlo    | rdicarlo | tesisti | aimagelab-srv-00 | 14 |
-| Federico Landi    | flandi | dottorandi | aimagelab-srv-00 | 15 |
-| --    | -- | -- | softechict-nvidia | 1 |
 
 ## Configurazione dei nodi
 Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv, pur non essendo nodi SLURM. Conseguentemente, vedono il file system `/homes` e `/nas` e utilizzano i module environments (comando `module`) per lo switch tra diverse versioni di CUDA e Anaconda.
