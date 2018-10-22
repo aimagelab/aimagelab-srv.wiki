@@ -16,7 +16,6 @@ Non è più possibile richiedere GPU in modalità esclusiva, se non per esigenze
 | Stefano Pini       | spini      | dottorandi | aimagelab-srv-00 | 9                    |
 | Angelo Porrello    | aporrello  | dottorandi | aimagelab-srv-00 | 10                   |
 | Matteo Tomei       | mtomei     | dottorandi | aimagelab-srv-00 | 11                   |
-| Federico Fulgeri   | ffulgeri   | tesisti    | aimagelab-srv-00 | 12                   |
 | Fabio Manganaro    | fmanganaro | tesisti     | aimagelab-srv-00 | 13 |
 | Rosario Di Carlo    | rdicarlo | tesisti | aimagelab-srv-00 | 14 |
 
