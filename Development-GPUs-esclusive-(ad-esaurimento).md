@@ -11,10 +11,8 @@ Non è più possibile richiedere GPU in modalità esclusiva, se non per esigenze
 | Riccardo Gasparini | rgasparini | assegnisti | aimagelab-srv-00 | 4                    |
 | Fabio Lanzi        | flanzi     | assegnisti | aimagelab-srv-00 | 5                    |
 | Federico Bolelli   | fbolelli   | dottorandi | aimagelab-srv-00 | 6                    |
-| Michele Cancilla   | mcancilla  | assegnisti | aimagelab-srv-00 | 7                    |
 | Federico Pollastri | fpollastri | dottorandi | aimagelab-srv-00 | 8                    |
 | Stefano Pini       | spini      | dottorandi | aimagelab-srv-00 | 9                    |
-| Angelo Porrello    | aporrello  | dottorandi | aimagelab-srv-00 | 10                   |
 | Matteo Tomei       | mtomei     | dottorandi | aimagelab-srv-00 | 11                   |
 | Fabio Manganaro    | fmanganaro | tesisti     | aimagelab-srv-00 | 13 |
 | Rosario Di Carlo    | rdicarlo | tesisti | aimagelab-srv-00 | 14 |
