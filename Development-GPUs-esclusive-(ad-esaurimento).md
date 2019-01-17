@@ -7,11 +7,7 @@ Non è più possibile richiedere GPU in modalità esclusiva, se non per esigenze
 |--------------------|------------|------------|------------------|----------------------|
 | Marcella Cornia    | mcornia    | dottorandi | aimagelab-srv-00 | 1                    |
 | Andrea Palazzi     | apalazzi   | dottorandi | aimagelab-srv-00 | 3                    |
-| Riccardo Gasparini | rgasparini | assegnisti | aimagelab-srv-00 | 4                    |
-| Fabio Lanzi        | flanzi     | assegnisti | aimagelab-srv-00 | 5                    |
 | Federico Bolelli   | fbolelli   | dottorandi | aimagelab-srv-00 | 6                    |
-| Stefano Pini       | spini      | dottorandi | aimagelab-srv-00 | 9                    |
-| Fabio Manganaro    | fmanganaro | tesisti     | aimagelab-srv-00 | 13 |
 | Rosario Di Carlo    | rdicarlo | tesisti | aimagelab-srv-00 | 14 |
 
 ## Configurazione dei nodi
