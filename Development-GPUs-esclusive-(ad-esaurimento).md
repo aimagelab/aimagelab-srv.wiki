@@ -6,7 +6,6 @@ Non è più possibile richiedere GPU in modalità esclusiva, se non per esigenze
 | Nome e cognome     | username   | group      | host             | CUDA_VISIBLE_DEVICES |
 |--------------------|------------|------------|------------------|----------------------|
 | Marcella Cornia    | mcornia    | dottorandi | aimagelab-srv-00 | 1                    |
-| Andrea Palazzi     | apalazzi   | dottorandi | aimagelab-srv-00 | 3                    |
 | Federico Bolelli   | fbolelli   | dottorandi | aimagelab-srv-00 | 6                    |
 | Rosario Di Carlo    | rdicarlo | tesisti | aimagelab-srv-00 | 14 |
 
