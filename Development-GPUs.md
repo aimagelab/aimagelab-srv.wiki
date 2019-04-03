@@ -46,11 +46,25 @@ Passate poi alla scheda "**Project interpreter**" e aggiungete un nuovo project 
 
 Nella schermata successiva, inserite poi la password.
 
-Selezionate l'interprete: utilizzate `/usr/local/anaconda2/request_dev_gpu.sh` per Anaconda2, o `/usr/local/anaconda3/request_dev_gpu.sh` per Anaconda3. Se utilizzate un virtualenv, copiate uno dei due .sh nella vostra home folder e aggiustate il path del binario di Python di conseguenza.
+Selezionate l'interprete: utilizzate `/usr/local/anaconda2/request_dev_gpu.sh` per Anaconda2, o `/usr/local/anaconda3/request_dev_gpu.sh` per Anaconda3. Se utilizzate un virtualenv, copiate uno dei due .sh nella vostra home folder e aggiustate il path del binario di Python di conseguenza ([vedi esempio](#Esempio-interprete-custom)).
 
 Aggiornate anche le sync folders come sopra.
 
 Cliccate OK e uscite dai Settings. PyCharm impiegherà qualche minuto per sincronizzarsi con il server.
+
+### Esempio interprete custom
+
+Interprete da poter creare nella home folder e che permette di utilizzare un numero variabile di GPU.
+```shell
+#!/bin/bash
+python="/usr/local/anaconda3/bin/python"
+n_gpu=${GPU:-1} # Use GPU environment variable if it exists, use 1 instead
+if [[ $@ != *"generator3.py"* ]]; then
+    /usr/bin/srun -Q --immediate=10 --partition=dev --qos=dev --gres=gpu:$n_gpu $python "$@"
+else
+    $python "$@"
+fi
+```
 
 ### Debugging
 A questo punto, potete creare un file Python e debuggarlo. Dovreste vedere correttamente le informazioni di debug:
