@@ -32,11 +32,13 @@ sbatch, srun, salloc |	Submit a job
 squeue	| Lists jobs in the queue
 sinfo	| Prints queue information about nodes and partitions
 sbatch batch script	| Submits a batch script to the queue
-scancel jobid	| Cancel a job from the queue
-scontrol hold jobid	| Puts a job on hold in the queue.
-scontrol release	| Releases a job from hold
-scontrol requeue	| Requeue a running, suspended or finished Slurm batch job into pending state.
-scontrol show job jobid	| Produce a very detailed report for the job.
+scancel _\<jobid\>_	| Cancel a job from the queue
+scontrol hold _\<jobid\>_	| Puts a job on hold in the queue.
+scontrol release _\<jobid\>_	| Releases a job from hold
+scontrol requeue _\<jobid\>_	| Requeue a running, suspended or finished Slurm batch job into pending state.
+scontrol show job _\<jobid\>_	| Produce a very detailed report for the job.
+sacct -u _\<user-name\>_	| Show all user job information starting from 00:00:00 of the current day.
+sacct -u _\<user-name\>_ --starttime \<YYYY-MM-DD\>	| Show all user job information starting from a specific date.
 
 ### Submit a job
 ```
