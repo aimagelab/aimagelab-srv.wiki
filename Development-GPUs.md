@@ -3,23 +3,23 @@ AImageLab mette a disposizione GPU di sviluppo utilizzabili tramite debugging re
 ## Accesso alle GPU di sviluppo
 Possono accedere alle GPU di sviluppo tutti gli utenti dell'LDAP AImageLab-SRV (strutturati, dottorandi, assegnisti, tesisti). Per richiedere la registrazione di un nuovo utente, aprire una issue in questo repository.
 
-## Configurazione dei nodi
+### Configurazione dei nodi
 Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv. Conseguentemente, vedono il file system `/homes` e `/nas` e possono utilizzare i module environments.
 
-## Uso da shell
+### Uso da shell
 Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando dal nodo di login o da un nodo di sviluppo:
 ``srun --partition=dev --qos=dev --gres=gpu:1 --pty bash``
 
 **Nota**: è vietato accedere alle specifiche GPU sui nodi di sviluppo senza passare per lo scheduler SLURM.
 
-## Configurazione di PyCharm
+### Uso da IDE (PyCharm)
 
-### Creazione di un nuovo progetto
+#### Creazione di un nuovo progetto
 Creare un nuovo progetto con una location sul proprio PC.
 
 ![](https://github.com/aimagelab/aimagelab-srv/blob/master/assets/development-gpus/1.PNG)
 
-### Configurazione di deployment
+#### Configurazione di deployment
 
 Andare in **File->Settings->Build, Execution, Deployment->Deployment**
 
@@ -45,7 +45,7 @@ Nella scheda **Options** (sotto **Deployment**), controllate che il valore del c
 
 Cliccate su "Apply".
 
-### Configurazione interprete remoto
+#### Configurazione interprete remoto
 Passate poi alla scheda "**Project interpreter**" e aggiungete un nuovo project interpreter cliccando sul simbolo della ruota dentata. Scegliete "SSH Interpreter", "New server configuration", e inserite host e username come prima.
 
 ![](https://github.com/aimagelab/aimagelab-srv/blob/master/assets/development-gpus/5.PNG)
@@ -58,7 +58,7 @@ Aggiornate anche le sync folders come sopra.
 
 Cliccate OK e uscite dai Settings. PyCharm impiegherà qualche minuto per sincronizzarsi con il server.
 
-### Esempio interprete custom
+#### Esempio interprete custom
 
 Interprete da poter creare nella home folder e che permette di utilizzare un numero variabile di GPU.
 ```shell
@@ -72,7 +72,7 @@ else
 fi
 ```
 
-### Debugging
+#### Debugging
 A questo punto, potete creare un file Python e debuggarlo. Dovreste vedere correttamente le informazioni di debug:
 
 ![](https://github.com/aimagelab/aimagelab-srv/blob/master/assets/development-gpus/7.PNG)
