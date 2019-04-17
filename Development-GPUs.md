@@ -6,6 +6,12 @@ Possono accedere alle GPU di sviluppo tutti gli utenti dell'LDAP AImageLab-SRV (
 ## Configurazione dei nodi
 Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv. Conseguentemente, vedono il file system `/homes` e `/nas` e possono utilizzare i module environments.
 
+## Uso da shell
+Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando dal nodo di login o da un nodo di sviluppo:
+``srun --partition=dev --qos=dev --gres=gpu:1 --pty bash``
+
+**Nota**: è vietato accedere alle specifiche GPU sui nodi di sviluppo senza passare per lo scheduler SLURM.
+
 ## Configurazione di PyCharm
 
 ### Creazione di un nuovo progetto
