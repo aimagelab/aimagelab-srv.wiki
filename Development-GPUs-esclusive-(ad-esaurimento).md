@@ -5,7 +5,6 @@ Non è più possibile richiedere GPU in modalità esclusiva, se non per esigenze
 
 | Nome e cognome     | username   | group      | host             | CUDA_VISIBLE_DEVICES |
 |--------------------|------------|------------|------------------|----------------------|
-| Marcella Cornia    | mcornia    | dottorandi | aimagelab-srv-00 | 1                    |
 
 ## Configurazione dei nodi
 Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv, pur non essendo nodi SLURM. Conseguentemente, vedono il file system `/homes` e `/nas` e utilizzano i module environments (comando `module`) per lo switch tra diverse versioni di CUDA e Anaconda.
