@@ -8,18 +8,23 @@ Possono accedere alle GPU di sviluppo tutti gli utenti dell'LDAP AImageLab-SRV (
 
 **Studenti:** È possibile richiedere fino a 1 GPU di sviluppo contemporaneamente. Ogni sessione di sviluppo dura al massimo 2 ore.
 
+ℹ️ **Politiche di scheduling**: le richieste di GPU di sviluppo da parte dello staff di ricerca hanno precedenza immediata sulle sessioni di debug degli studenti. Le sessioni di sviluppo degli studenti possono quindi essere terminate senza preavviso qualora questo sia l'unico modo per soddisfare le necessità dello staff di ricerca.
+
 ### Uso da shell
+⚠️ **Attenzione**: è vietato accedere alle specifiche GPU sui nodi di sviluppo senza passare per lo scheduler SLURM. Quindi, chi si connette via ssh a un nodo di sviluppo non può lanciare script in GPU.
+
+⚠️ **Attenzione**: è assolutamente vietato settare manualmente la variabile d'ambiente `CUDA_VISIBLE_DEVICES`.
+
 Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando dal nodo di login o da un nodo di sviluppo:
 
 **Staff di ricerca:** ``srun --partition=dev --gres=gpu:1 --pty bash``
 
 **Studenti:** ``srun --partition=students-dev --gres=gpu:1 --pty bash``
 
-⚠️ **Attenzione**: è vietato accedere alle specifiche GPU sui nodi di sviluppo senza passare per lo scheduler SLURM. Quindi, chi si connette via ssh a un nodo di sviluppo non può lanciare script in GPU.
-
-⚠️ **Attenzione**: è assolutamente vietato settare manualmente la variabile d'ambiente `CUDA_VISIBLE_DEVICES`.
 
 ### Uso da IDE (PyCharm)
+
+⚠️ **Attenzione**: è assolutamente vietato settare manualmente la variabile d'ambiente `CUDA_VISIBLE_DEVICES`. Evitare l'uso di questa variabile in qualsiasi codice.
 
 #### Creazione di un nuovo progetto
 Creare un nuovo progetto con una location sul proprio PC.
