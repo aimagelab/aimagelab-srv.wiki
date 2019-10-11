@@ -1,3 +1,5 @@
+ℹ️ **Sospensione:** Al momento i servizi di HPC di CINECA non vengono utilizzati da AImageLab, per mancanza di incompatibilità tra le due strutture.
+
 AImageLab regularly uses systems at Cineca HPC. Contrary to aimagelab-srv, Cineca HPC is an external service, which does not share any part of the AImagelab filesystem.
 
 Cineca HPC, at present, is mainly used:
