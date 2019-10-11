@@ -1,4 +1,12 @@
+## Filesystem /homes
+
+`/homes` è il filesystem che contiene le home folders di tutti gli utenti. È implementato in RAID-6, con un disco hot-spare, e connesso a 10Gbps. Viene effettuato, in tempo reale, un backup in MO-27 su una seconda architettura RAID-6 con hot spare.
+
+**Utilizzo:** Questo filesystem va utilizzato per codice e informazioni vitali. Non deve essere utilizzato per lo storage di dataset, checkpoints e informazioni che possano essere riscaricate e/o ricalcolate.
+
 ## Filesystem /nas
+
+Si consiglia di 
 
 | Mount point        |  folder | fstype | group      | size             | Utilizzo |
 |--------------------|---------|    ---|--------------|----|----------------------|
