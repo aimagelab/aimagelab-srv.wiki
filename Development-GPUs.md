@@ -1,16 +1,23 @@
-AImageLab mette a disposizione GPU di sviluppo utilizzabili tramite debugging remoto. Le GPU di sviluppo sono gestite da SLURM, all'interno della partizione `dev`.
+AImageLab mette a disposizione GPU di sviluppo utilizzabili tramite debugging remoto. Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv. Conseguentemente, vedono il file system `/homes` e `/nas` e possono utilizzare i module environments.
 
 ## Accesso alle GPU di sviluppo
-Possono accedere alle GPU di sviluppo tutti gli utenti dell'LDAP AImageLab-SRV (strutturati, dottorandi, assegnisti, tesisti). Per richiedere la registrazione di un nuovo utente, aprire una issue in questo repository.
+Possono accedere alle GPU di sviluppo tutti gli utenti dell'LDAP AImageLab-SRV (strutturati, dottorandi, assegnisti, collaboratori, tesisti, studenti, ospiti). Le GPU di sviluppo sono gestite da SLURM, all'interno delle partizioni `dev` e `students-dev`, rispettivamente dedicate allo **staff di ricerca** (strutturati, dottorandi, assegnisti, collaboratori) e agli **studenti** (tesisti e studenti non tesisti).
 
-### Configurazione dei nodi
-Gli host contenenti GPU di sviluppo replicano la stessa configurazione di tutti i nodi aimagelab-srv. Conseguentemente, vedono il file system `/homes` e `/nas` e possono utilizzare i module environments.
+### Limiti
+**Staff di ricerca:** È possibile richiedere fino a 5 GPU di sviluppo contemporaneamente. Ogni sessione di sviluppo dura al massimo 4 ore.
+
+**Studenti:** È possibile richiedere fino a 1 GPU di sviluppo contemporaneamente. Ogni sessione di sviluppo dura al massimo 2 ore.
 
 ### Uso da shell
 Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando dal nodo di login o da un nodo di sviluppo:
-``srun --partition=dev --qos=dev --gres=gpu:1 --pty bash``
 
-**Nota**: è vietato accedere alle specifiche GPU sui nodi di sviluppo senza passare per lo scheduler SLURM.
+**Staff di ricerca:** ``srun --partition=dev --gres=gpu:1 --pty bash``
+
+**Studenti:** ``srun --partition=students-dev --gres=gpu:1 --pty bash``
+
+⚠️ **Attenzione**: è vietato accedere alle specifiche GPU sui nodi di sviluppo senza passare per lo scheduler SLURM. Quindi, chi si connette via ssh a un nodo di sviluppo non può lanciare script in GPU.
+
+⚠️ **Attenzione**: è assolutamente vietato settare manualmente la variabile d'ambiente `CUDA_VISIBLE_DEVICES`.
 
 ### Uso da IDE (PyCharm)
 
