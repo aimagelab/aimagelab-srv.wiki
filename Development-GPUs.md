@@ -65,6 +65,8 @@ Passate poi alla scheda "**Project interpreter**" e aggiungete un nuovo project 
 Nella schermata successiva, inserite poi la password.
 
 Selezionate l'interprete:
+
+
 **Staff di ricerca:** `/usr/local/anaconda3/slurm/dev/python3`
 
 **Studenti:** `/usr/local/anaconda3/slurm/students-dev/python3`
