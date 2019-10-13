@@ -64,7 +64,12 @@ Passate poi alla scheda "**Project interpreter**" e aggiungete un nuovo project 
 
 Nella schermata successiva, inserite poi la password.
 
-Selezionate l'interprete: utilizzate `/usr/local/anaconda2/request_dev_gpu.sh` per Anaconda2, o `/usr/local/anaconda3/request_dev_gpu.sh` per Anaconda3. Se utilizzate un virtualenv, copiate uno dei due .sh nella vostra home folder e aggiustate il path del binario di Python di conseguenza ([vedi esempio](#Esempio-interprete-custom)).
+Selezionate l'interprete:
+**Staff di ricerca:** `/usr/local/anaconda3/slurm/dev/python3`
+
+**Studenti:** `/usr/local/anaconda3/slurm/students-dev/python3`
+
+Se utilizzate un virtualenv, copiate uno dei due file di cui sopra nella vostra home folder e aggiustate il path del binario di Python di conseguenza ([vedi esempio](#Esempio-interprete-custom)).
 
 Aggiornate anche le sync folders come sopra.
 
@@ -78,7 +83,7 @@ Interprete da poter creare nella home folder e che permette di utilizzare un num
 python="/usr/local/anaconda3/bin/python"
 n_gpu=${GPU:-1} # Use GPU environment variable if it exists, use 1 instead
 if [[ $@ != *"generator3.py"* ]]; then
-    /usr/bin/srun -Q --immediate=10 --partition=dev --qos=dev --gres=gpu:$n_gpu $python "$@"
+    /usr/bin/srun -Q --immediate=10 --partition=[dev|students-dev] --gres=gpu:$n_gpu $python "$@"
 else
     $python "$@"
 fi
