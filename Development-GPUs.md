@@ -35,7 +35,7 @@ Creare un nuovo progetto con una location sul proprio PC.
 
 Andare in **File->Settings->Build, Execution, Deployment->Deployment**
 
-Cliccare sul simbolo + verde per aggiungere un nuovo server di deployment. Il nome del server è `aimagelab-srv-00.ing.unimore.it`, e il type è `SFTP`.
+Cliccare sul simbolo + verde per aggiungere un nuovo server di deployment. Il nome del server è `aimagelab-srv-10.ing.unimore.it`, e il type è `SFTP`.
 
 ![](https://github.com/aimagelab/aimagelab-srv/blob/master/assets/development-gpus/2.PNG)
 
