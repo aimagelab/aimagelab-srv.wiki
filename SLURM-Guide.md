@@ -2,7 +2,7 @@
 
 SLURM has three key functions. Firstly, it allocates exclusive and/or non-exclusive access to resources (compute nodes) to users for some duration of time, so they can perform their work. Secondly, it provides a framework for starting, executing, and monitoring work (normally a parallel job) on the set of allocated nodes. Finally, it arbitrates contention for resources by managing the queue of pending jobs.
 
-Currently, SLURM is the scheduling system of **aimagelab-srv**, the **New Galileo** and (coming soon) **D.A.V.I.D.E.** . A comprehensive documentation can be found on the [SchedMD site](https://slurm.schedmd.com/documentation.html).
+Currently, SLURM is the scheduling system of **aimagelab-srv** and **MARCONI100**. A comprehensive documentation can be found on the [SchedMD site](https://slurm.schedmd.com/documentation.html).
 
 ## Running applications using SLURM
 With SLURM you can specify the tasks that you want to be executed; the system takes care of running these tasks and returns the results to the user. If the resources are full, then SLURM holds your jobs and runs them when they will become available.
