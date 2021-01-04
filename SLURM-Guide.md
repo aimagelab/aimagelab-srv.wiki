@@ -100,19 +100,6 @@ where `<resource_spec>` can be one of the following:
 --gres=gpu:X                   number of GPUs to be requested
 ```
 
-### SLURM directives: memory allocation
-The default memory depends on the partition/queue you are working with. You can specify the requested memory with the `--mem=<value>` directive up to to maximum memory available on the nodes.
-
-```
-#SBATCH --mem=10000
-```
-The default measurement unit for memory requests is the Megabyte (in the example above, we are requesting for 10000MB per node). It is possible to ask for an amount of memory expressed in GB, like this:
-
-```
-#SBATCH --mem=10GB
-```
-
-
 ### Other SLURM directives
 ```
 #SBATCH --account=<account_no>          --> name of the project to be accounted to (useful on Cineca HPC systems)
