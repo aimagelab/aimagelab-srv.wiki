@@ -14,10 +14,9 @@ Dal 2019, tutte le nuove posizioni di storage attivate in `/nas` vengono impleme
 
 | Mount point        |  folder | fstype | group      | size             | Note|
 |--------------------|---------|    ---|--------------|----|----------------------|
-| `/nas/softechict-nas-0`     | `\\softechict-nas-0\softechict-nas-0` | nfs4 | -- | 17 TB | Ad esaurimento.|
-| `/nas/softechict-nas-1`     | `\\softechict-nas-1\softechict-nas-1` | nfs4 | -- | 12 TB | Ad esaurimento.       |
+| `/nas/softechict-nas-1`     | `\\softechict-nas-1\softechict-nas-1` | nfs4 | -- | 12 TB | :white_check_mark: **Utilizzabile**. |
 | `/nas/softechict-nas-2`     | `\\softechict-nas-1\softechict-nas-2` | nfs4 | -- | 11 TB | :white_check_mark: **Utilizzabile**. |
-| `/nas/softechict-nvidia`     | `softechict-nvidia:/mnt/raid` | nfs4 | -- | 2 TB | Vecchio raid softechict-nvidia       |
+| `/nas/softechict-nas-3`     | `\\softechict-nas-1\softechict-nas-2` | nfs4 | -- | 11 TB | :white_check_mark: **Utilizzabile**. |
 | `/nas/backups`     | `\\houston\softechict-nvidia` | cifs | administrators | 17 TB | backups softechict-cluster, appoggio dati di amministrazione       |
 | `/nas/houston`     | `\\houston\softechict-nvidia` | cifs | houston-users | 22 TB | Ad esaurimento.      |
 | `/nas/majinbu`     | `\\majinbu\public` | cifs | majinbu-users | 21 TB | Ad esaurimento.       |
