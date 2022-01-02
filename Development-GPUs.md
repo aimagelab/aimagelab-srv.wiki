@@ -10,7 +10,7 @@ Possono accedere alle GPU di sviluppo tutti gli utenti di AImageLab-SRV. Le riso
 
 ℹ️ **Politiche di scheduling**: le richieste di GPU di sviluppo da parte dello staff di ricerca hanno precedenza sulle sessioni di debug degli studenti.
 
-### Uso da shell
+## Uso da shell
 ⚠️ **Attenzione**: è vietato accedere alle specifiche GPU sui nodi di sviluppo senza passare per lo scheduler SLURM. Quindi, chi si connette via ssh a un nodo di sviluppo non può lanciare script in GPU.
 
 Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando dal nodo di login o da un nodo di sviluppo:
@@ -19,7 +19,8 @@ Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando d
 
 **Studenti:** ``srun --partition=students-dev --gres=gpu:1 --pty bash``
 
-### Uso da IDE (Visual Studio Code)
+## Uso da IDE
+### Visual Studio Code
 * Dal tab `Extensions`, installare le estensioni `Remote - SSH` e `Remote - SSH: Editing Configuration Files`
 * Connettersi a `aimagelab-srv-00.ing.unimore.it` (ad es.: `F1`, `Remote-SSH: Connect to Host...`) ed entrare nella folder del proprio progetto (ad es. tramite: `F1`, `File: Open Folder...`)
 * Dal tab `Extensions`, sull'host remoto installare le estensioni `Python` e `Pylance`
@@ -33,7 +34,7 @@ Studenti: `srun -Q --immediate=10 --partition=students-dev --gres=gpu:1 --time 6
           "path": "/homes/lbaraldi/m3/bash.sh"
         }
 
-### Uso da IDE (PyCharm)
+### PyCharm
 
 #### Creazione di un nuovo progetto
 Creare un nuovo progetto con una location sul proprio PC.
