@@ -31,7 +31,7 @@ Studenti: `srun -Q --immediate=10 --partition=students-dev --gres=gpu:1 --time 6
 * Aprire (o creare se inesistente) il file `$projectFolder/.vscode/settings.json`, ed assicurarsi che contenga la seguente coppia chiave-valore:  
 
         "terminal.integrated.automationProfile.linux": {
-          "path": "/homes/lbaraldi/m3/bash.sh"
+          "path": "$projectFolder/bash.sh"
         }
 
 ### PyCharm
