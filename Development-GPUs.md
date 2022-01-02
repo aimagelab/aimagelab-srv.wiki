@@ -23,9 +23,10 @@ Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando d
 * Dal tab `Extensions`, installare le estensioni `Remote - SSH` e `Remote - SSH: Editing Configuration Files`
 * Connettersi a `aimagelab-srv-00.ing.unimore.it` (ad es.: `F1`, `Remote-SSH: Connect to Host...`) ed entrare nella folder del proprio progetto (ad es. tramite: `F1`, `File: Open Folder...`)
 * Dal tab `Extensions`, sull'host remoto installare le estensioni `Python` e `Pylance`
-* Creare il file `$projectFolder/bash.sh`, dove `$projectFolder` indica la folder del progetto, contenente:
-Staff di ricerca: `srun -Q --immediate=10 --partition=dev --gres=gpu:1 --time 60:00 --pty bash`
+* Creare il file `$projectFolder/bash.sh`, dove `$projectFolder` indica la folder del progetto, contenente:  
+Staff di ricerca: `srun -Q --immediate=10 --partition=dev --gres=gpu:1 --time 60:00 --pty bash`  
 Studenti: `srun -Q --immediate=10 --partition=students-dev --gres=gpu:1 --time 60:00 --pty bash`
+
 * Aprire (o creare se inesistente) il file `$projectFolder/.vscode/settings.json`, ed assicurarsi che contenga la seguente coppia chiave-valore:
 ```
 "terminal.integrated.automationProfile.linux": {
