@@ -28,6 +28,8 @@ Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando d
 Staff di ricerca: `srun -Q --immediate=10 --partition=dev --gres=gpu:1 --time 60:00 --pty bash`  
 Studenti: `srun -Q --immediate=10 --partition=students-dev --gres=gpu:1 --time 60:00 --pty bash`
 
+Controllare che il file `$projectFolder/bash.sh` abbia tutti i permessi di esecuzione. In caso contrario eseguire `chmod +x $projectFolder/bash.sh`
+
 * Aprire (o creare se inesistente) il file `$projectFolder/.vscode/settings.json`, ed assicurarsi che contenga la seguente coppia chiave-valore:  
 
         "terminal.integrated.automationProfile.linux": {
