@@ -79,9 +79,7 @@ Nella schermata successiva, inserite poi la password.
 Selezionate l'interprete:
 
 
-**Staff di ricerca:** `/usr/local/anaconda3/slurm/dev/python3`
-
-**Studenti:** `/usr/local/anaconda3/slurm/students-dev/python3`
+`/usr/local/anaconda3/slurm/dev/python3`
 
 Se utilizzate un virtualenv, copiate uno dei due file di cui sopra nella vostra home folder e aggiustate il path del binario di Python di conseguenza ([vedi esempio](#Esempio-interprete-custom)).
 
@@ -101,7 +99,7 @@ if [[ $1 == "--version" ]] || [[ $1 == "-V" ]]; then
 elif [[ $@ == *"generator3.py"* ]] || [[ $@ == *"import socket"* ]] || [[ $n_gpu == 0 ]] || [[ $@ == *"packaging_tool.py"* ]]; then
     $python "$@"
 else
-    /usr/bin/srun -Q --immediate=10 --partition=dev --gres=gpu:$n_gpu $python "$@"
+    /usr/bin/srun -Q --immediate=10 --partition=all_serial --gres=gpu:$n_gpu $python "$@"
 fi
 ```
 
