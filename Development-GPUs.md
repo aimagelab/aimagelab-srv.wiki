@@ -15,9 +15,9 @@ Possono accedere alle GPU di sviluppo tutti gli utenti di AImageLab-SRV. Le riso
 
 Per ottenere una shell con una GPU di sviluppo, utilizzare il seguente comando dal nodo di login o da un nodo di sviluppo:
 
-**Staff di ricerca:** ``srun --partition=dev --gres=gpu:1 --pty bash``
+**Staff di ricerca:** ``srun --partition=all_serial --gres=gpu:1 --pty bash``
 
-**Studenti:** ``srun --partition=students-dev --gres=gpu:1 --pty bash``
+**Studenti:** ``srun --partition=all_serial --gres=gpu:1 --pty bash``
 
 ## Uso da IDE
 ### Visual Studio Code
